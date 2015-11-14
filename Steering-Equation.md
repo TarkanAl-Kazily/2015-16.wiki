@@ -6,3 +6,16 @@ We found through geometry and trigonometry that the angular velocity (the radian
 
 dθ/dt = ds/dt * sin^2(θ)/[a * (sin(θ) - θ) * (cos(θ) + 1)]
 
+By the definition of radians:
+
+ds/dt = dθ/dt * k
+
+If the distance from the center of the turning circle is k, then the distance from the inner wheels to the center of the turning circle is (k - L/2) where L is the distance between the wheels. The distance from the center of the turning circle to the outer wheels is (k + L/2).
+
+So the speed of the inner wheels can be represented by:
+
+di/dt = dθ/dt * (k - L/2) = ds/dt - (dθ/dt * L/2)
+
+For the outer wheels, it becomes +, not -.
+
+do/dt = dθ/dt * (k + L/2) = ds/dt + (dθ/dt * L/2)
