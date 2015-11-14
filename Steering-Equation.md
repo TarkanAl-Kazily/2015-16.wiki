@@ -19,3 +19,9 @@ di/dt = dθ/dt * (k - L/2) = ds/dt - (dθ/dt * L/2)
 For the outer wheels, it becomes +, not -.
 
 do/dt = dθ/dt * (k + L/2) = ds/dt + (dθ/dt * L/2)
+
+So if we want to turn in a circle with pivot θ, then we can use these equations to find the wheels speeds of the inner and outer wheels. The outer wheels are on the left if θ is positive, and on the right if θ is negative.
+
+Since we have a potentiometer measuring θ at the pivot, we know what the turning radius is at all times. If we want to change our pivot while moving forward, we simply change what our input θ to θ' is to our equations. Since the ratio of the wheel speeds changes the turning radius, this makes our robot turn with a new angle θ'. Using our x-input from the joystick, you increment or decrement θ before inputting into our function. That way, if the x-input is 0, θ will not change and the rover stays in the same turn.
+
+If θ' would be outside of physical bounds for the rover, simply clip the value within a set of safe bounds. If θ' is too close to 0, the calculated radius of curvature increases without bound, so set the wheel speeds equal below a value θ small.
